@@ -108,7 +108,16 @@ footer {
   display: grid;
   place-items: center;
   z-index: 2000;
+  pointer-events: none;
   transition: opacity 0.4s ease, visibility 0.4s ease;
+  animation: loader-fallback 0.4s ease 2.5s forwards;
+}
+
+@keyframes loader-fallback {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
 }
 
 .loader.hidden {
